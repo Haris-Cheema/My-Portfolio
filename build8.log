@@ -1,0 +1,63 @@
+﻿
+> temp_app@0.1.0 build
+> next build
+
+node.exe : ΓÜá Attempted to 
+load 
+@next/swc-win32-x64-msvc, 
+but an error occurred: An 
+Application Control policy 
+has blocked this file.
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (ΓÜá Att  
+  empted t...cked this fil   
+ e.:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+\\?\D:\VS Code\Portfolio\node
+_modules\@next\swc-win32-x64-
+msvc\next-swc.win32-x64-msvc.
+node
+  Skipping creating a lockfile at D:\VS Code\Portfolio\.next\lock because we're using WASM bindings
+Γû▓ Next.js 16.2.4 (Turbopack)
+
+  Creating an optimized production build ...
+ΓÜá Attempted to load 
+@next/swc-win32-x64-msvc, 
+but an error occurred: An 
+Application Control policy 
+has blocked this file.
+\\?\D:\VS Code\Portfolio\node
+_modules\@next\swc-win32-x64-
+msvc\next-swc.win32-x64-msvc.
+node
+
+> Build error occurred
+Error: Turbopack is not 
+supported on this platform 
+(win32/x64) because native 
+bindings are not available. 
+Only WebAssembly (WASM) 
+bindings were loaded, and 
+Turbopack requires native 
+bindings.
+
+To build on this platform, 
+use Webpack instead:
+  next build --webpack
+
+For more information, see: ht
+tps://nextjs.org/docs/app/api
+-reference/turbopack#supporte
+d-platforms
+    at ignore-listed frames
